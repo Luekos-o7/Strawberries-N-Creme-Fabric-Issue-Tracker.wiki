@@ -7,7 +7,9 @@ True to form, I have no Idea what I'm doing, as I haven't used github since High
 ## What is Strawberries N' Creme?
 Strawberries N' Creme is a QoL and Performance enhancing (hopefully) modpack for Minecraft! Yippee!
 
-As of writing this, it's still in Community Alpha. 
+Originally it was a fork of [Choclatey:Remelted](https://modrinth.com/modpack/choclatey-re-melted). Now it's primary goal is to provide better Quality of life and some Accessibility for people with conditions that can be effected by Eyestrain.
+
+As of writing this, it's still in **Community Alpha.** 
 
 You can find it [Here on Modrinth](https://modrinth.com/modpack/strawberries-n-creme)!
 
